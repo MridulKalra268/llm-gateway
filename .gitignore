@@ -1,0 +1,55 @@
+# ============================================================
+# Secrets / environment
+# ============================================================
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ============================================================
+# Virtual environments
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+llm-gateway/
+
+# ============================================================
+# Generated model artifacts (built inside Docker, not committed)
+# ============================================================
+app/onnx_embedder/
+app/classifier_mlp.npz
+
+# ============================================================
+# Training data & pipeline output (large, regenerable)
+# ============================================================
+data/
+corpus_labeled.jsonl
+merged_corpus.jsonl
+label_checkpoint.json
+label_failures.jsonl
+
+# ============================================================
+# OS / editors / logs
+# ============================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

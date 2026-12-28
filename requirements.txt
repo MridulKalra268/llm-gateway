@@ -1,0 +1,25 @@
+# Web Framework & Async Server
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+python-multipart>=0.0.9
+
+# Settings & Validation
+pydantic==2.10.3
+pydantic-settings==2.6.1
+email-validator>=2.0.0
+python-dotenv==1.0.1
+
+# Database & Cache (Async Drivers)
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+redis[hiredis]==5.2.1
+
+# Embeddings & Classification (ONNX Runtime — no PyTorch at runtime)
+onnxruntime>=1.18,<2
+tokenizers>=0.20,<1
+numpy==1.26.4
+
+# Networking, Security & Resilience
+httpx==0.27.0
+tenacity==8.2.3
+cryptography>=42.0.0
